@@ -391,3 +391,17 @@ footer{
         column-count: 2;
     }
 }
+
+/* Original layout stays. Sections grow instead of cutting the text. */
+#club-ethos,
+footer {
+    height: auto;
+}
+
+#club-ethos::after,
+#times::after,
+header::after {
+    content: "";
+    display: table;
+    clear: both;
+}
